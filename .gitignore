@@ -1,0 +1,13 @@
+# Exclure les fichiers indésirables
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.venv
+.vscode
+.idea
+Data/
+*.pth
+*.pt
+runs/
